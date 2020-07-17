@@ -1,1 +1,3 @@
-Welcome to the aaic-docs wiki!
+## メンテナンス情報
+
+* 現在メンテナンスの予定はありません。
